@@ -4,11 +4,11 @@
 
 ### INFRAESTRUCTURA
 
-!["Logo Github"](image-1.png)
+!["Logo Github"](github.png)
 
-!["Logo Node.js"](image.png)
+!["Logo Node.js"](nodejs.png)
 
-!["Logo pnpm"](https://pnpm.io/imp/logros/pnpm-standard.png)
+!["Logo pnpm"](pnpm.png)
 
 ### FRONT END
 
